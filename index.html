@@ -8,15 +8,10 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 <style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
-        Roboto, Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     display: flex;
     height: 100vh;
     background: #2a2a2a;
@@ -24,13 +19,8 @@ body {
     overflow: hidden;
 }
 
-button {
-    font: inherit;
-}
-
-[hidden] {
-    display: none !important;
-}
+button { font: inherit; }
+[hidden] { display: none !important; }
 
 /* 左側選單 */
 .sidebar {
@@ -49,11 +39,7 @@ button {
     transition: transform .3s ease;
 }
 
-.branding {
-    margin-bottom: 40px;
-    width: 100%;
-}
-
+.branding { margin-bottom: 40px; width: 100%; }
 .branding h1 {
     color: #fff;
     font-size: 24px;
@@ -62,16 +48,9 @@ button {
     margin-bottom: 8px;
     white-space: nowrap;
 }
+.branding p { font-size: 14px; color: #a0a0a0; }
 
-.branding p {
-    font-size: 14px;
-    color: #a0a0a0;
-}
-
-.menu {
-    width: 100%;
-    flex-grow: 1;
-}
+.menu { width: 100%; flex-grow: 1; }
 
 .menu-category,
 .about-nav-btn {
@@ -82,16 +61,8 @@ button {
     border-radius: 4px;
     transition: .2s;
 }
-
-.menu-category {
-    font-size: 12px;
-    margin-bottom: 20px;
-}
-
-.about-nav-btn {
-    font-size: 13px;
-    margin-bottom: 12px;
-}
+.menu-category { font-size: 12px; margin-bottom: 20px; }
+.about-nav-btn { font-size: 13px; margin-bottom: 12px; }
 
 .menu-category:hover,
 .about-nav-btn:hover {
@@ -107,11 +78,7 @@ button {
     text-shadow: 0 0 8px rgba(255,255,255,.6);
 }
 
-.menu ul {
-    list-style: none;
-    margin-bottom: 15px;
-    width: 100%;
-}
+.menu ul { list-style: none; margin-bottom: 15px; width: 100%; }
 
 .menu li {
     margin-bottom: 12px;
@@ -130,17 +97,9 @@ button {
     display: block;
 }
 
-.menu li:hover {
-    background: rgba(255,255,255,.05);
-}
-
-.menu li:hover .nav-item-text {
-    color: #fff;
-}
-
-.menu li.active {
-    background: rgba(255,255,255,.1);
-}
+.menu li:hover { background: rgba(255,255,255,.05); }
+.menu li:hover .nav-item-text { color: #fff; }
+.menu li.active { background: rgba(255,255,255,.1); }
 
 .menu li.active .nav-item-text {
     color: #fff;
@@ -154,20 +113,13 @@ button {
     padding-bottom: 20px;
     width: 100%;
 }
-
 .contact-title {
     color: #888;
     font-size: 14px;
     letter-spacing: 1px;
     margin-bottom: 12px;
 }
-
-.social-icons {
-    display: flex;
-    gap: 16px;
-    justify-content: center;
-}
-
+.social-icons { display: flex; gap: 16px; justify-content: center; }
 .social-icon-link {
     color: #aaa;
     font-size: 18px;
@@ -181,7 +133,6 @@ button {
     justify-content: center;
     transition: .2s;
 }
-
 .social-icon-link:hover {
     color: #fff;
     background: rgba(255,255,255,.15);
@@ -251,13 +202,9 @@ button {
 }
 
 .gallery-item:hover .overlay,
-.gallery-item:focus-visible .overlay {
-    opacity: 1;
-}
+.gallery-item:focus-visible .overlay { opacity: 1; }
 
-.gallery-item:hover .cover-img {
-    transform: scale(1.05);
-}
+.gallery-item:hover .cover-img { transform: scale(1.05); }
 
 .project-title-grid {
     color: #fff;
@@ -280,20 +227,11 @@ button {
 }
 
 @keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
-.detail-header-text {
-    margin-bottom: 60px;
-    text-align: center;
-}
+.detail-header-text { margin-bottom: 60px; text-align: center; }
 
 .detail-title {
     color: #fff;
@@ -320,16 +258,10 @@ button {
     width: 100%;
 }
 
-.content-block-item {
-    width: 100%;
-    margin-top: 30px;
-}
+.content-block-item { width: 100%; margin-top: 30px; }
 
 /* 圖片與影片 */
-.media-slot {
-    width: 100%;
-    overflow: hidden;
-}
+.media-slot { width: 100%; overflow: hidden; }
 
 .media-slot > img,
 .media-slot > video,
@@ -341,9 +273,7 @@ button {
     border-radius: 4px;
 }
 
-.media-slot > iframe {
-    aspect-ratio: 16 / 9;
-}
+.media-slot > iframe { aspect-ratio: 16 / 9; }
 
 .youtube-link-card {
     width: 100%;
@@ -390,9 +320,7 @@ button {
 }
 
 /* 圖片藝廊 */
-.gallery-grid-block {
-    width: 100%;
-}
+.gallery-grid-block { width: 100%; }
 
 .photo-grid-container {
     display: flex;
@@ -422,9 +350,7 @@ button {
     transition: transform .3s;
 }
 
-.photo-grid-item:hover img {
-    transform: scale(1.02);
-}
+.photo-grid-item:hover img { transform: scale(1.02); }
 
 /* 文字 */
 .text-block {
@@ -457,15 +383,8 @@ button {
     transition: transform .2s;
 }
 
-.tool-icon-item:hover {
-    transform: translateY(-3px) scale(1.08);
-}
-
-.tool-icon-item img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-}
+.tool-icon-item:hover { transform: translateY(-3px) scale(1.08); }
+.tool-icon-item img { max-width: 100%; max-height: 100%; object-fit: contain; }
 
 /* 回到頁首 */
 .back-to-top-container {
@@ -535,24 +454,11 @@ button {
     transform: scale(1.1);
 }
 
-.lightbox-close {
-    top: 30px;
-    right: 30px;
-    font-size: 20px;
-}
+.lightbox-close { top: 30px; right: 30px; font-size: 20px; }
+.lightbox-prev { left: 30px; }
+.lightbox-next { right: 30px; }
 
-.lightbox-prev {
-    left: 30px;
-}
-
-.lightbox-next {
-    right: 30px;
-}
-
-:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 3px;
-}
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
 /* 響應式版面 */
 @media (max-width: 800px) {
@@ -568,43 +474,24 @@ button {
         box-shadow: 5px 0 20px rgba(0,0,0,.8);
     }
 
-    .menu-toggle-btn {
-        display: flex;
-    }
+    .menu-toggle-btn { display: flex; }
 
     .gallery-view {
         grid-template-columns: repeat(2,1fr);
         padding: 70px 10px 10px;
     }
 
-    .lightbox-btn {
-        width: 40px;
-        height: 40px;
-        font-size: 18px;
-    }
-
-    .lightbox-prev {
-        left: 10px;
-    }
-
-    .lightbox-next {
-        right: 10px;
-    }
-
-    .photo-grid-item {
-        height: 180px;
-    }
+    .lightbox-btn { width: 40px; height: 40px; font-size: 18px; }
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+    .photo-grid-item { height: 180px; }
 }
 
 @media (max-width: 480px) {
-    .gallery-view {
-        grid-template-columns: 1fr;
-    }
-
-    .photo-grid-item {
-        height: 140px;
-    }
+    .gallery-view { grid-template-columns: 1fr; }
+    .photo-grid-item { height: 140px; }
 }
+
 /* Evernight：等高、保持比例，整組與影片同寬 */
 .project-detail-container[data-id="item-evernight"] .gallery-grid-block {
     container-type: inline-size;
@@ -721,8 +608,8 @@ button {
                 title="Creatures.Afterdark on Instagram"
                 aria-label="Creatures.Afterdark on Instagram"
             >
-    <i class="fab fa-instagram" aria-hidden="true"></i>
-</a>
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
         </div>
     </div>
 </aside>
@@ -951,90 +838,41 @@ const projects = [
         ]
     },
     {
-        id: "item-4",
-        title: "Character Design",
-        coverSrc: "assets/covers/cover_cha.png",
-        descText: "Character design across diverse mediumsincluding animated shorts, games, merchandise, and LINE stickersshowcasing versatile visual styles.",
+        id: "item-evernight",
+        title: "Evernight — 2D Animation",
+        coverSrc: "assets/covers/cover_night.png",
+        descText: "An ongoing original 2D animation and character design project exploring a fantasy world inhabited by peculiar nocturnal creatures.",
         blocks: [
+            {
+                type: "media",
+                mediaSrc: "assets/evernight/R-setting.png",
+                mediaType: "image",
+                marginTop: "0px"
+            },
+            {
+                type: "media",
+                mediaSrc: "https://www.youtube.com/embed/ZCaJdPVAWpE?enablejsapi=1",
+                mediaType: "youtube",
+                marginTop: "30px"
+            },
+            {
+                type: "text",
+                text: "",
+                marginTop: "30px"
+            },
             {
                 type: "gallery",
                 images: [
-                    "assets/character_design/bird1.png",
-                    "assets/character_design/bird2.png"
+                    "assets/evernight/ccp1.png",
+                    "assets/evernight/bear.PNG",
+                    "assets/evernight/IMGraa.png"
                 ],
                 marginTop: "0px"
             },
             {
-                type: "gallery",
-                images: [
-                    "assets/character_design/monster1.jpg",
-                    "assets/character_design/monster2.jpg",
-                    "assets/character_design/monster3.jpg",
-                    "assets/character_design/monster4.jpg",
-                    "assets/character_design/monster5.jpg",
-                    "assets/character_design/monster6.jpg"
-                ],
-                marginTop: "20px"
-            },
-            {
-                type: "gallery",
-                images: [
-                    "assets/character_design/bunnyB.png",
-                    "assets/character_design/bunnyA.png"
-                ],
-                marginTop: "30px"
-            },
-            {
-                type: "gallery",
-                images: [
-                    "assets/character_design/cook1.jpg",
-                    "assets/character_design/cook2.jpg",
-                    "assets/character_design/cook3.jpg"
-                ],
-                marginTop: "30px"
-            },
-            {
-                type: "gallery",
-                images: [
-                    "assets/character_design/ill1.jpg",
-                    "assets/character_design/ill2.jpg",
-                    "assets/character_design/ill3.jpg",
-                    "assets/character_design/ill4.jpg"
-                ],
-                marginTop: "30px"
-            },
-            {
-                type: "gallery",
-                images: [
-                    "assets/character_design/night-setting1.png",
-                    "assets/character_design/night-setting2.png",
-                    "assets/character_design/cha-setting.png"
-                ],
-                marginTop: "30px"
-            },
-            {
-                type: "gallery",
-                images: [
-                    "assets/character_design/ls001.jpg",
-                    "assets/character_design/ls002.jpg",
-                    "assets/character_design/ls003.png",
-                    "assets/character_design/ls004.png",
-                    "assets/character_design/ls005.png",
-                    "assets/character_design/ls006.png",
-                    "assets/character_design/ls007.png",
-                    "assets/character_design/ls008.png",
-                    "assets/character_design/ls009.png",
-                    "assets/character_design/ls010.png",
-                    "assets/character_design/ls011.png",
-                    "assets/character_design/ls012.png",
-                    "assets/character_design/ls013.png",
-                    "assets/character_design/ls014.png",
-                    "assets/character_design/ls015.png",
-                    "assets/character_design/ls016.png",
-                    "assets/character_design/ls017.png",
-                    "assets/character_design/ls018.png",
-                    "assets/character_design/ls019.png"
-                ],
+                type: "media",
+                mediaSrc: "https://www.youtube.com/embed/WHpYKgMm_sU?enablejsapi=1",
+                mediaType: "youtube",
                 marginTop: "30px"
             }
         ]
@@ -1194,29 +1032,90 @@ const projects = [
         ]
     },
     {
-        id: "item-evernight",
-        title: "Evernight",
-        coverSrc: "assets/covers/cover_night.png",
-        descText: "An ongoing original animation project exploring a fantasy world of peculiar nocturnal creatures.",
+        id: "item-4",
+        title: "Character Design",
+        coverSrc: "assets/covers/cover_cha.png",
+        descText: "Character design across diverse mediumsincluding animated shorts, games, merchandise, and LINE stickersshowcasing versatile visual styles.",
         blocks: [
-            {
-    type: "text",
-    text: "Concept and character design",
-    marginTop: "0px"
-},
             {
                 type: "gallery",
                 images: [
-                    "assets/evernight/ccp1.png",
-                    "assets/evernight/bear.PNG",
-                    "assets/evernight/IMGraa.png"
+                    "assets/character_design/bird1.png",
+                    "assets/character_design/bird2.png"
                 ],
                 marginTop: "0px"
             },
             {
-                type: "media",
-                mediaSrc: "https://www.youtube.com/embed/WHpYKgMm_sU?enablejsapi=1",
-                mediaType: "youtube",
+                type: "gallery",
+                images: [
+                    "assets/character_design/monster1.jpg",
+                    "assets/character_design/monster2.jpg",
+                    "assets/character_design/monster3.jpg",
+                    "assets/character_design/monster4.jpg",
+                    "assets/character_design/monster5.jpg",
+                    "assets/character_design/monster6.jpg"
+                ],
+                marginTop: "20px"
+            },
+            {
+                type: "gallery",
+                images: [
+                    "assets/character_design/bunnyB.png",
+                    "assets/character_design/bunnyA.png"
+                ],
+                marginTop: "30px"
+            },
+            {
+                type: "gallery",
+                images: [
+                    "assets/character_design/cook1.jpg",
+                    "assets/character_design/cook2.jpg",
+                    "assets/character_design/cook3.jpg"
+                ],
+                marginTop: "30px"
+            },
+            {
+                type: "gallery",
+                images: [
+                    "assets/character_design/ill1.jpg",
+                    "assets/character_design/ill2.jpg",
+                    "assets/character_design/ill3.jpg",
+                    "assets/character_design/ill4.jpg"
+                ],
+                marginTop: "30px"
+            },
+            {
+                type: "gallery",
+                images: [
+                    "assets/character_design/night-setting1.png",
+                    "assets/character_design/night-setting2.png",
+                    "assets/character_design/cha-setting.png"
+                ],
+                marginTop: "30px"
+            },
+            {
+                type: "gallery",
+                images: [
+                    "assets/character_design/ls001.jpg",
+                    "assets/character_design/ls002.jpg",
+                    "assets/character_design/ls003.png",
+                    "assets/character_design/ls004.png",
+                    "assets/character_design/ls005.png",
+                    "assets/character_design/ls006.png",
+                    "assets/character_design/ls007.png",
+                    "assets/character_design/ls008.png",
+                    "assets/character_design/ls009.png",
+                    "assets/character_design/ls010.png",
+                    "assets/character_design/ls011.png",
+                    "assets/character_design/ls012.png",
+                    "assets/character_design/ls013.png",
+                    "assets/character_design/ls014.png",
+                    "assets/character_design/ls015.png",
+                    "assets/character_design/ls016.png",
+                    "assets/character_design/ls017.png",
+                    "assets/character_design/ls018.png",
+                    "assets/character_design/ls019.png"
+                ],
                 marginTop: "30px"
             }
         ]
@@ -1573,10 +1472,8 @@ let previousFocus = null;
 /* 共用元素 */
 function element(tag, className, text) {
     const node = document.createElement(tag);
-
     if (className) node.className = className;
     if (text !== undefined) node.textContent = text;
-
     return node;
 }
 
@@ -1693,10 +1590,7 @@ function bindGalleryItem(item, images, index) {
     if (image.complete) setRatio();
 
     makeClickable(item, () => openLightbox(images, index));
-    item.setAttribute(
-        'aria-label',
-        `Open gallery image ${index + 1}`
-    );
+    item.setAttribute('aria-label', `Open gallery image ${index + 1}`);
 }
 
 function makeGallery(images) {
@@ -1743,10 +1637,7 @@ function makeMedia(block, title) {
         link.href = src;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
-        link.setAttribute(
-            'aria-label',
-            `Watch ${title} on YouTube`
-        );
+        link.setAttribute('aria-label', `Watch ${title} on YouTube`);
 
         const image = element('img');
         image.src =
@@ -1904,11 +1795,7 @@ makeClickable(aboutButton, () => showView('about'));
 
 menuToggle.addEventListener('click', () => {
     const open = sidebar.classList.toggle('active');
-
-    menuToggle.setAttribute(
-        'aria-expanded',
-        String(open)
-    );
+    menuToggle.setAttribute('aria-expanded', String(open));
 });
 
 about.querySelector('.back-to-top-btn')
@@ -1945,26 +1832,16 @@ document.getElementById('lightboxNext')
     .addEventListener('click', () => stepLightbox(1));
 
 lightbox.addEventListener('click', event => {
-    if (event.target === lightbox) {
-        closeLightbox();
-    }
+    if (event.target === lightbox) closeLightbox();
 });
 
 /* 鍵盤操作 */
 document.addEventListener('keydown', event => {
     if (lightbox.hidden) return;
 
-    if (event.key === 'Escape') {
-        closeLightbox();
-    }
-
-    if (event.key === 'ArrowLeft') {
-        stepLightbox(-1);
-    }
-
-    if (event.key === 'ArrowRight') {
-        stepLightbox(1);
-    }
+    if (event.key === 'Escape') closeLightbox();
+    if (event.key === 'ArrowLeft') stepLightbox(-1);
+    if (event.key === 'ArrowRight') stepLightbox(1);
 
     if (event.key === 'Tab') {
         const buttons = Array.from(
